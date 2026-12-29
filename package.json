@@ -1,14 +1,23 @@
 {
-  "name": "sql_class",
+  "name": "mysql-express",
   "version": "1.0.0",
-  "description": "",
-  "license": "ISC",
-  "author": "M.Hilal",
-  "type": "commonjs",
+  "description": "Practice Express app connected to a local MySQL database with mysql2, EJS views, and Faker-generated fake users.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js"
   },
+  "keywords": [
+    "mysql",
+    "mysql2",
+    "express",
+    "ejs",
+    "nodejs",
+    "crud",
+    "faker"
+  ],
+  "author": "Muhammad Hilal",
+  "license": "ISC",
+  "type": "commonjs",
   "devDependencies": {
     "@faker-js/faker": "^10.5.0"
   },
